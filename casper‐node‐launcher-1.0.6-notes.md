@@ -1,6 +1,7 @@
 # New node_util functionality.  
 
-I just published casper-node-launcher 1.0.6 for documentation updates and mostly node_util.py.  Updating to this will restart your node.  You can pull down the new node_util.py directly from github with:
+I just published casper-node-launcher 1.0.6 for documentation updates and mostly node_util.py.  Updating to this will restart your node.  
+You can pull down the new node_util.py (without restarting you node) from github with:
 
 ```bash
 cd /etc/casper
